@@ -1,6 +1,6 @@
 ##  Overview
 
-## About US
+## About us
    * Carlin Mische
    * Franklin Slaby
    * Michael Thomas
