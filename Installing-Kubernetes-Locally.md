@@ -27,7 +27,8 @@ Just some small notes on bits that may not be covered there:
 
 Just gonna go over quick how to verify those things, as after you get those, the install should work perfectly.
 
-Found this page on stackoverflow: http://stackoverflow.com/questions/34478673/how-to-update-check-the-ubuntu-kernel-configuration
+Found this page on stackoverflow: 
+http://stackoverflow.com/questions/34478673/how-to-update-check-the-ubuntu-kernel-configuration
 
 Which explains that kernal configuration options can be found in /boot/config-*  (where * represents any sequence of characters afterwords, a common representation)
 
