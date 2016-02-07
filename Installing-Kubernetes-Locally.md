@@ -37,7 +37,6 @@ By changing the config options in both of these files accordingly and rebooting,
 
 ----
 
-Added copy of current kubernetes docs to svn in the /docs directory. The document refered to is at /svn/docs/getting-started-guides/docker.md as well for installing a local docker cluster.
 {{{
 root@Shaggy:/home/carlin# kubectl get svc nginx
 NAME      LABELS      SELECTOR    IP(S)        PORT(S)
