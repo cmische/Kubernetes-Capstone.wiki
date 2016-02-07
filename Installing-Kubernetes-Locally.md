@@ -11,6 +11,7 @@ Just some small notes on bits that may not be covered there:
 1.You need to have docker installed on one machine.
 
 2.Your kernel should support memory and swap accounting. Ensure that the following configs are turned on in your linux kernel:
+
     CONFIG_RESOURCE_COUNTERS=y
     CONFIG_MEMCG=y
     CONFIG_MEMCG_SWAP=y
@@ -18,6 +19,7 @@ Just some small notes on bits that may not be covered there:
     CONFIG_MEMCG_KMEM=y
 
 1.Enable the memory and swap accounting in the kernel, at boot, as command line parameters as follows:
+
     GRUB_CMDLINE_LINUX="cgroup_enable=memory swapaccount=1"
 
 ----
