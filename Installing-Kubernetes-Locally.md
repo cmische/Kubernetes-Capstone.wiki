@@ -37,9 +37,7 @@ By changing the config options in both of these files accordingly and rebooting,
 
 ----
 
-{{{
-root@Shaggy:/home/carlin# kubectl get svc nginx
-NAME      LABELS      SELECTOR    IP(S)        PORT(S)
-nginx     run=nginx   run=nginx   10.0.0.122   80/TCP
-}}}
+`root@Shaggy:/home/carlin# kubectl get svc nginx`
+`NAME      LABELS      SELECTOR    IP(S)        PORT(S)`
+`nginx     run=nginx   run=nginx   10.0.0.122   80/TCP`
 All in all, I was able to access the web service by pointing my browser at the given url from within the network my server was on http://10.0.0.122:80/
