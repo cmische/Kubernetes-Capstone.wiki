@@ -36,17 +36,12 @@ Welcome to the capstone projects Trac demo site. On your individual project site
 
 ## Learning Links (temporary)
 
-https://github.com/kubernetes/kubernetes/tree/master/docs/getting-started-guides
-
-http://www.infoq.com/articles/scaling-docker-with-kubernetes
-
-https://news.ycombinator.com/item?id=10506372
-
-http://stackoverflow.com/questions/18285212/how-to-scale-docker-containers-in-production
-
-http://kubernetes.io/gettingstarted/
-
-https://keepingitclassless.net/2015/11/kubernetes-basic-concepts/
+* https://github.com/kubernetes/kubernetes/tree/master/docs/getting-started-guides
+* http://www.infoq.com/articles/scaling-docker-with-kubernetes
+* https://news.ycombinator.com/item?id=10506372
+* http://stackoverflow.com/questions/18285212/how-to-scale-docker-containers-in-production
+* http://kubernetes.io/gettingstarted/
+* https://keepingitclassless.net/2015/11/kubernetes-basic-concepts/
 
 ## Kubernetes Build Documentation
  * [Installing Kubernetes Locally](Installing Kubernetes Locally)
