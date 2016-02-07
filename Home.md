@@ -2,7 +2,7 @@
 
 Welcome to the capstone projects Trac demo site. On your individual project site, you might put a brief description of the project and other helpful information in the opening paragraph.  Below is where you should place links to allow others to quickly access important information such as your contact information for team members, project specification document, weekly reports, project schedule, and other information that project mentors and the course instructor will need. The TA for the course will also provide links to all the projcess and code audits conducted throughout the semester.
 
-== About US ==
+## About US
  * '''Team Name'''
 [[Image(ProjectTeam SampleImage.jpg)]]
    * [wiki:CarlinMische Carlin Mische]
@@ -10,7 +10,7 @@ Welcome to the capstone projects Trac demo site. On your individual project site
    * [wiki:MichaelThomas Michael Thomas]
    * [wiki:HeatherMalmskog Heather Malmskog]
 
-== Project Documents ==
+## Project Documents
 
  * '''Initiation / Req. / Design / Test'''
    * Project Specification Document
@@ -34,7 +34,7 @@ Welcome to the capstone projects Trac demo site. On your individual project site
    * '''Closure'''
      * Project Postmortem Document
 
-== Learning Links (temporary) ==
+## Learning Links (temporary)
 
 https://github.com/kubernetes/kubernetes/tree/master/docs/getting-started-guides
 
@@ -48,5 +48,5 @@ http://kubernetes.io/gettingstarted/
 
 https://keepingitclassless.net/2015/11/kubernetes-basic-concepts/
 
-== Kubernetes Build Documentation ==
+## Kubernetes Build Documentation
  * [wiki:InstallingKubernetesLocally Installing Kubernetes Locally]
