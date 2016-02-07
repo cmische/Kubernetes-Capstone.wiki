@@ -49,4 +49,4 @@ http://kubernetes.io/gettingstarted/
 https://keepingitclassless.net/2015/11/kubernetes-basic-concepts/
 
 ## Kubernetes Build Documentation
- * [wiki:InstallingKubernetesLocally Installing Kubernetes Locally]
+ * https://github.com/Misch-/Kubernetes-Capstone/wiki/Installing-Kubernetes-Locally
