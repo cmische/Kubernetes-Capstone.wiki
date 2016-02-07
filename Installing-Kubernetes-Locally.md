@@ -6,7 +6,7 @@ Just some small notes on bits that may not be covered there:
 
 ----
 
-== Prerequisites ==
+### Prerequisites ==
 
 1.You need to have docker installed on one machine.
 
