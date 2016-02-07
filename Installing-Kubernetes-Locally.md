@@ -29,9 +29,9 @@ Just gonna go over quick how to verify those things, as after you get those, the
 Found this page on stackoverflow: 
 http://stackoverflow.com/questions/34478673/how-to-update-check-the-ubuntu-kernel-configuration
 
-Which explains that kernal configuration options can be found in /boot/config-*  (where * represents any sequence of characters afterwords, a common representation)
+Which explains that kernal configuration options can be found in `/boot/config-*`  (where * represents any sequence of characters afterwords, a common representation)
 
-The grub options can be found in /etc/default/grub
+The grub options can be found in `/etc/default/grub`
 
 By changing the config options in both of these files accordingly and rebooting, you should be good to install kubernetes according to the documentation.
 
@@ -40,4 +40,4 @@ By changing the config options in both of these files accordingly and rebooting,
     root@Shaggy:/home/carlin# kubectl get svc nginx
     NAME      LABELS      SELECTOR    IP(S)        PORT(S)
     nginx     run=nginx   run=nginx   10.0.0.122   80/TCP
-All in all, I was able to access the web service by pointing my browser at the given url from within the network my server was on http://10.0.0.122:80/
+All in all, I was able to access the web service by pointing my browser at the given url from within the network my server was on `http://10.0.0.122:80/`
