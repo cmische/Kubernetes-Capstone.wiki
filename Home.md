@@ -10,30 +10,6 @@ Welcome to the capstone projects Trac demo site. On your individual project site
    * [wiki:MichaelThomas Michael Thomas]
    * [wiki:HeatherMalmskog Heather Malmskog]
 
-## Project Documents
-
- * '''Initiation / Req. / Design / Test'''
-   * Project Specification Document
- * '''Execution'''
-   * Coding Standard
- * '''Control'''
-   * '''Sprint Reports'''
-     * Sprint Report for Sprint 1
-     * Sprint Report for Sprint 2
-     * Sprint Report for Sprint 3
-     * Sprint Report for Sprint 4
-   * '''Weekly Reports'''
-     * [wiki:WeeklyReport1-30 Weekly Report for 1-30-2016]
-     * [wiki:WeeklyReport2-5 Weekly Report for 2-5-2016]
-   * '''Process Audits'''
-     * Process Audit 1
-     * Process Audit 1 - Results
-   * '''Code Audits'''
-     * Code Audit 1
-     * Code Audit 1 - Results
-   * '''Closure'''
-     * Project Postmortem Document
-
 ## Learning Links (temporary)
 
 * https://github.com/kubernetes/kubernetes/tree/master/docs/getting-started-guides
