@@ -14,6 +14,7 @@
 * http://stackoverflow.com/questions/18285212/how-to-scale-docker-containers-in-production
 * http://kubernetes.io/gettingstarted/
 * https://keepingitclassless.net/2015/11/kubernetes-basic-concepts/
+* Ubuntu cluster installation (out of date) http://kubernetes.io/v1.1/docs/getting-started-guides/ubuntu.html
 
 ## Kubernetes Build Documentation
  * [Installing Kubernetes Locally](Installing Kubernetes Locally)
