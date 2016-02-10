@@ -1,13 +1,13 @@
 ##  Overview
 
 ## About us
-
+![
    * Carlin Mische
    * Franklin Slaby
    * Michael Thomas
    * Heather Malmskog
 
-![picture of us](http://i.imgur.com/9HKTit8.jpg)
+picture of us](http://i.imgur.com/9HKTit8.jpg)
 
 ## Learning Links (temporary)
 
