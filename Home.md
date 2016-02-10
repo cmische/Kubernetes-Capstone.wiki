@@ -7,7 +7,7 @@
    * Michael Thomas
    * Heather Malmskog
 
-![picture of us](http://imgur.com/9HKTit8)
+![picture of us](http://i.imgur.com/9HKTit8.jpg)
 
 ## Learning Links (temporary)
 
