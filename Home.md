@@ -7,6 +7,8 @@
    * Michael Thomas
    * Heather Malmskog
 
+![](http://imgur.com/9HKTit8)
+
 ## Learning Links (temporary)
 
 * https://github.com/kubernetes/kubernetes/tree/master/docs/getting-started-guides
