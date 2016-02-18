@@ -191,3 +191,7 @@ We have three choices for networking our services,
 **NodePort**: Containers are created on ephermeral ports and an INCOMING connection to the NodePort is forwarded via a DNAT (Address:Port change from a specified incoming port)
 
 **LoadBalancer**: Currently only supported on the Google Compute Cloud, automatically configures load balancing for containers for a service via an internal IP address that can be exposed. In this way services can lay on top of each other and form dependencies.
+
+---
+
+Unfortunately none of those networking choices really work out for running a local kubernetes cluster in any kind of production environment. Looking into putting HAProxy in the cluster as a container and implementing it as a load balancer.
