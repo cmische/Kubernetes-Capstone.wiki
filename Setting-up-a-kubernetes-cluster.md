@@ -303,3 +303,29 @@ root@kube01:~/kubernetes-1.1.7/cluster#
 ```
 
 You'll probably want to copy `/kubernetes/cluster/ubuntu/binaries/kubectl` into your local path somewhere like `/usr/bin/` so that you can use kubectl commands without having to provide the absolute path to the binary.
+
+If you continue getting the following error still
+
+```
+It looks as if you don't have a compiled kubectl binary
+
+If you are running from a clone of the git repo, please run
+'./build/run.sh hack/build-cross.sh'. Note that this requires having
+Docker installed.
+
+If you are running from a binary release tarball, something is wrong. 
+Look at http://kubernetes.io/ for information on how to contact the 
+development team for help.
+```
+
+you can append this last location line to `~/kubernetes/cluster/kubectl.sh` then it should be able to locate the binary properly
+
+```
+locations=(
+    "${KUBE_ROOT}/_output/dockerized/bin/${host_os}/${host_arch}/kubectl"
+    "${KUBE_ROOT}/_output/local/bin/${host_os}/${host_arch}/kubectl"
+    "${KUBE_ROOT}/platforms/${host_os}/${host_arch}/kubectl"
+    "${KUBE_ROOT}/cluster/ubuntu/binaries/kubectl"
+  )
+```
+
