@@ -162,3 +162,142 @@ Setup
 ----
 
 After that, you're ready to bring up the cluster
+
+```
+root@kube01:~/kubernetes-1.1.7/cluster# ./kube-up.sh 
+... Starting cluster using provider: ubuntu
+... calling verify-prereqs
+Identity added: /root/.ssh/id_rsa (/root/.ssh/id_rsa)
+... calling kube-up
+No local binaries for kube-up, downloading... 
+~/kubernetes-1.1.7/cluster/ubuntu ~/kubernetes-1.1.7/cluster
+Prepare flannel 0.4.0 release ...
+  % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+100   608    0   608    0     0   3629      0 --:--:-- --:--:-- --:--:--  3640
+100 2393k  100 2393k    0     0  2311k      0  0:00:01  0:00:01 --:--:-- 3616k
+Prepare etcd 2.0.12 release ...
+  % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+100   607    0   607    0     0   3569      0 --:--:-- --:--:-- --:--:--  3570
+100 3713k  100 3713k    0     0   551k      0  0:00:06  0:00:06 --:--:--  917k
+Prepare kubernetes 1.0.3 release ...
+  % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+100   149    0   149    0     0    878      0 --:--:-- --:--:-- --:--:--   881
+  0     0    0   593    0     0   2620      0 --:--:-- --:--:-- --:--:--  2620
+100  116M  100  116M    0     0  26.4M      0  0:00:04  0:00:04 --:--:-- 28.1M
+~/kubernetes-1.1.7/cluster/ubuntu/kubernetes/server ~/kubernetes-1.1.7/cluster/ubuntu ~/kubernetes-1.1.7/cluster
+~/kubernetes-1.1.7/cluster/ubuntu ~/kubernetes-1.1.7/cluster
+Done! All your commands locate in kubernetes/cluster/ubuntu/binaries dir
+~/kubernetes-1.1.7/cluster
+Deploying master and node on machine 169.55.21.75
+
+Password: 
+Password: 
+make-ca-cert.sh                                                                                                 100% 3270     3.2KB/s   00:00    
+config-default.sh                                                                                               100% 3281     3.2KB/s   00:00    
+util.sh                                                                                                         100%   19KB  19.4KB/s   00:00    
+kube-proxy.conf                                                                                                 100%  684     0.7KB/s   00:00    
+kubelet.conf                                                                                                    100%  644     0.6KB/s   00:00    
+flanneld.conf                                                                                                   100%  577     0.6KB/s   00:00    
+kubelet                                                                                                         100% 2155     2.1KB/s   00:00    
+kube-proxy                                                                                                      100% 2230     2.2KB/s   00:00    
+flanneld                                                                                                        100% 2131     2.1KB/s   00:00    
+kube-scheduler.conf                                                                                             100%  674     0.7KB/s   00:00    
+kube-controller-manager.conf                                                                                    100%  744     0.7KB/s   00:00    
+etcd.conf                                                                                                       100%  664     0.7KB/s   00:00    
+flanneld.conf                                                                                                   100%  568     0.6KB/s   00:00    
+kube-apiserver.conf                                                                                             100%  674     0.7KB/s   00:00    
+etcd                                                                                                            100% 2073     2.0KB/s   00:00    
+kube-controller-manager                                                                                         100% 2672     2.6KB/s   00:00    
+flanneld                                                                                                        100% 2131     2.1KB/s   00:00    
+kube-scheduler                                                                                                  100% 2360     2.3KB/s   00:00    
+kube-apiserver                                                                                                  100% 2358     2.3KB/s   00:00    
+reconfDocker.sh                                                                                                 100% 1759     1.7KB/s   00:00    
+etcd                                                                                                            100% 6494KB   6.3MB/s   00:00    
+etcdctl                                                                                                         100% 6041KB   5.9MB/s   00:00    
+kube-controller-manager                                                                                         100%   32MB  31.7MB/s   00:00    
+flanneld                                                                                                        100% 8695KB   8.5MB/s   00:00    
+kube-scheduler                                                                                                  100%   17MB  17.1MB/s   00:01    
+kube-apiserver                                                                                                  100%   38MB  38.0MB/s   00:00    
+kubelet                                                                                                         100%   34MB  34.0MB/s   00:00    
+kube-proxy                                                                                                      100%   17MB  16.9MB/s   00:00    
+flanneld                                                                                                        100% 8695KB   8.5MB/s   00:00    
+Password: 
+[sudo] password to start master: 
+etcd start/running, process 24417
+Connection to 169.55.21.75 closed.
+Deploying node on machine 169.44.62.101
+
+Password: 
+Password: 
+config-default.sh                                                                                               100% 3281     3.2KB/s   00:00    
+util.sh                                                                                                         100%   19KB  19.4KB/s   00:00    
+reconfDocker.sh                                                                                                 100% 1759     1.7KB/s   00:00    
+kube-proxy.conf                                                                                                 100%  684     0.7KB/s   00:00    
+kubelet.conf                                                                                                    100%  644     0.6KB/s   00:00    
+flanneld.conf                                                                                                   100%  577     0.6KB/s   00:00    
+kubelet                                                                                                         100% 2155     2.1KB/s   00:00    
+kube-proxy                                                                                                      100% 2230     2.2KB/s   00:00    
+flanneld                                                                                                        100% 2131     2.1KB/s   00:00    
+kubelet                                                                                                         100%   34MB  17.0MB/s   00:02    
+kube-proxy                                                                                                      100%   17MB  16.9MB/s   00:01    
+flanneld                                                                                                        100% 8695KB   8.5MB/s   00:01    
+Password: 
+[sudo] password to start node: 
+flanneld start/running, process 12277
+Connection to 169.44.62.101 closed.
+Deploying node on machine 169.44.62.99
+
+Password: 
+Password: 
+config-default.sh                                                                                               100% 3281     3.2KB/s   00:00    
+util.sh                                                                                                         100%   19KB  19.4KB/s   00:00    
+reconfDocker.sh                                                                                                 100% 1759     1.7KB/s   00:00    
+kube-proxy.conf                                                                                                 100%  684     0.7KB/s   00:00    
+kubelet.conf                                                                                                    100%  644     0.6KB/s   00:00    
+flanneld.conf                                                                                                   100%  577     0.6KB/s   00:00    
+kubelet                                                                                                         100% 2155     2.1KB/s   00:00    
+kube-proxy                                                                                                      100% 2230     2.2KB/s   00:00    
+flanneld                                                                                                        100% 2131     2.1KB/s   00:00    
+kubelet                                                                                                         100%   34MB  17.0MB/s   00:02    
+kube-proxy                                                                                                      100%   17MB  16.9MB/s   00:01    
+flanneld                                                                                                        100% 8695KB   8.5MB/s   00:01    
+Password: 
+[sudo] password to start node: 
+flanneld start/running, process 15964
+Connection to 169.44.62.99 closed.
+Validating masterPassword: 
+Password: 
+Password: 
+
+Validating capstone@169.55.21.75Password: 
+Password: 
+Password: 
+
+Validating capstone@169.44.62.101Password: 
+Password: 
+Password: 
+
+Validating capstone@169.44.62.99Password: 
+Password: 
+Password: 
+
+
+Kubernetes cluster is running.  The master is running at:
+
+  http://169.55.21.75:8080
+
+Using master 169.55.21.75
+It looks as if you don't have a compiled kubectl binary
+
+If you are running from a clone of the git repo, please run
+'./build/run.sh hack/build-cross.sh'. Note that this requires having
+Docker installed.
+
+If you are running from a binary release tarball, something is wrong. 
+Look at http://kubernetes.io/ for information on how to contact the 
+development team for help.
+root@kube01:~/kubernetes-1.1.7/cluster# 
+```
