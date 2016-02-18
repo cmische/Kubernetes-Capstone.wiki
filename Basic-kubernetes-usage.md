@@ -12,6 +12,9 @@ NAME            LABELS                                 STATUS
 169.44.62.101   kubernetes.io/hostname=169.44.62.101   Ready
 169.44.62.99    kubernetes.io/hostname=169.44.62.99    Ready
 169.55.21.75    kubernetes.io/hostname=169.55.21.75    Ready
+```
+
+```
 root@kube01:~/kubernetes-1.1.7/cluster# kubectl get service
 NAME           LABELS                                    SELECTOR            IP(S)           PORT(S)
 frontend       name=frontend                             name=frontend       192.168.3.99    80/TCP
@@ -19,12 +22,18 @@ kubernetes     component=apiserver,provider=kubernetes   <none>              192
 nginx          name=nginx                                name=nginx          192.168.3.106   80/TCP
 redis-master   name=redis-master                         name=redis-master   192.168.3.12    6379/TCP
 redis-slave    name=redis-slave                          name=redis-slave    192.168.3.98    6379/TCP
+```
+
+```
 root@kube01:~/kubernetes-1.1.7/cluster# kubectl get rc
 CONTROLLER     CONTAINER(S)   IMAGE(S)                                 SELECTOR            REPLICAS
 frontend       php-redis      gcr.io/google_samples/gb-frontend:v3     name=frontend       3
 nginx          nginx          mischgasm/nginx:v5                       name=nginx          3
 redis-master   master         redis                                    name=redis-master   1
 redis-slave    worker         gcr.io/google_samples/gb-redisslave:v1   name=redis-slave    2
+```
+
+```
 root@kube01:~/kubernetes-1.1.7/cluster# kubectl get pods
 NAME                 READY     STATUS    RESTARTS   AGE
 frontend-39xyg       1/1       Running   0          2d
@@ -36,6 +45,9 @@ nginx-fmzh9          1/1       Running   0          1d
 redis-master-kblc1   1/1       Running   1          4d
 redis-slave-i7p5p    1/1       Running   0          4d
 redis-slave-sqisd    1/1       Running   0          4d
+```
+
+```
 root@kube01:~/kubernetes-1.1.7/cluster# kubectl describe pods/nginx-04oil
 Name:                           nginx-04oil
 Namespace:                      default
