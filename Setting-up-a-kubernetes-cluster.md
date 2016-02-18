@@ -128,4 +128,4 @@ For basics, we only changed the following lines from the default install
 I haven't tested it, but the line
 `export ADMISSION_CONTROL=NamespaceLifecycle,LimitRanger,ServiceAccount,ResourceQuota,DenyEscalatingExec,SecurityContextDeny`
 
-includes DenyEscalatingExec , which we have to remove later, this is specific to Ubuntu on v1.17, it might be best to just remove it here.
+includes DenyEscalatingExec , which we have to remove later, this is specific to Ubuntu that doesn't use it on v1.17, it might be best to just remove it here.
