@@ -307,6 +307,8 @@ You'll probably want to copy `/kubernetes/cluster/ubuntu/binaries/kubectl` into 
 Troubleshooting
 ----
 
+### kubectl not found
+
 If you continue getting the following error still
 
 ```
