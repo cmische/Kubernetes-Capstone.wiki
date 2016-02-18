@@ -1,5 +1,8 @@
 # Setting up a kubernetes cluster
 
+Requirements
+----
+
 We used three Ubuntu trusty vms with stable release v1.17
 
 This guide assumes kernal parameters are configured; see https://github.com/Misch-/Kubernetes-Capstone/wiki/Installing-Kubernetes-Locally for reference. Procure yourself a few VMs that are all able to communicate and the following should go smooth.
