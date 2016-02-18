@@ -7,7 +7,7 @@ We used three Ubuntu trusty vms with stable release v1.17
 
 This guide assumes kernal parameters are configured; see https://github.com/Misch-/Kubernetes-Capstone/wiki/Installing-Kubernetes-Locally for reference. Procure yourself a few VMs that are all able to communicate and the following should go smooth.
 
-Pre-Setup configuration
+Pre-Setup config changes
 ----
 
 Kubernetes has the idea of providers, which are basically the method you use to install the cluster. After downloading a release, you can see a list of current providers in the following directory;
