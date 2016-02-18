@@ -7,6 +7,7 @@ Kubernetes is mostly managed using the kubectl binary. If you don't have that co
 Listing off some of the more obvious ones first
 
 Some knowledge is required, visit http://kubernetes.io/v1.0/docs/user-guide/README.html for a concept guide. If you aren't sure what any of the following are, RTFM;
+
 Terms:
 Cluster, Node, Pod, Label, Selector, Replication Controller, Service, Volume, Namespace
 
