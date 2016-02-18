@@ -29,4 +29,6 @@ Kubernetes has the idea of providers, which are basically the method you use to 
     drwxrwxr-x 3 root root  4096 Jan 27 16:06 vsphere
     root@kube01:~/kubernetes-1.1.7/cluster#
  
-We will be explaining an installation using ubuntu
+We will be explaining an installation using ubuntu.
+
+1. Install docker on all nodes (docker-engine should be the name of the official package)
