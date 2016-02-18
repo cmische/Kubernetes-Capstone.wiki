@@ -334,4 +334,7 @@ locations=(
   )
 ```
 
-### no connection to api server on ubuntu
+### no connection to api server on ubuntu (kube-api fails to start)
+
+check to make sure `DenyEscalatingExec` plugin isn't configured to start in `/etc/default/kube-apiserver`
+Try removing it if you find it there.
