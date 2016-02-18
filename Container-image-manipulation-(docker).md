@@ -72,4 +72,4 @@ Once logged in, you can run
 
 `docker tag <IMAGE ID>` will allow you to change the name of an image or it's repository.
 
-Most of the time, things should follow the following format user/repo:tag
+Most of the time, things should follow the following format user/repo:tag, this is actually the format used instead of <IMAGE ID> while running docker push and pull. IDS are a unique alternative to using the name.
