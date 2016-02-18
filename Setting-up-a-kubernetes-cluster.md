@@ -129,3 +129,7 @@ I haven't tested it, but the following line includes DenyEscalatingExec, which w
 
 `export ADMISSION_CONTROL=NamespaceLifecycle,LimitRanger,ServiceAccount,ResourceQuota,DenyEscalatingExec,SecurityContextDeny`
 
+You'll also want to configure your provider in 
+`~/kubernetes-1.1.7/cluster/kube-env.sh`
+
+`KUBERNETES_PROVIDER=${KUBERNETES_PROVIDER:-ubuntu}`
