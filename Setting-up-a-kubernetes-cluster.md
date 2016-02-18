@@ -139,3 +139,19 @@ You'll also want to configure your provider in
 `~/kubernetes-1.1.7/cluster/kube-env.sh`
 
 `KUBERNETES_PROVIDER=${KUBERNETES_PROVIDER:-ubuntu}`
+
+You'll need an ssh key for your root user
+
+```
+root@kube01:~/kubernetes/cluster# ssh-keygen -t rsa -b 4096 -C "carlinmische@gmail.com"
+Generating public/private rsa key pair.
+Enter file in which to save the key (/root/.ssh/id_rsa): 
+Enter passphrase (empty for no passphrase): 
+Enter same passphrase again: 
+Your identification has been saved in /root/.ssh/id_rsa.
+Your public key has been saved in /root/.ssh/id_rsa.pub.
+The key fingerprint is:
+6d:9c:89:ab:09:29:18:12:b9:a1:cd:b1:8f:90:ad:2c carlinmische@gmail.com
+...
+root@kube01:~/kubernetes/cluster# 
+```
