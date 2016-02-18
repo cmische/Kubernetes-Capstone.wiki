@@ -334,3 +334,4 @@ locations=(
   )
 ```
 
+### no connection to api server on ubuntu
