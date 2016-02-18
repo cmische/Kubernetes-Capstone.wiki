@@ -118,3 +118,5 @@ Two ways to make images, usually you'll start from a pre-existing one.
 * we can take an image, supply a docker build file, build the image with the file, and it will automatically make changes to and build the image from the original for us.
 
 ### Manual changes
+
+You can enter a running instance with the command `docker attach <IMAGE ID>` or you can start a new one and enter it with `docker exec -i -t <IMAGE ID> /bin/bash`
