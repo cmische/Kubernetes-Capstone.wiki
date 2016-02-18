@@ -89,6 +89,8 @@ Parameters can be specified manually, but you are almost always better off creat
 
 This is an example .yaml file for the guestbook example frontend
 
+`~/kubernetes/examples/guestbook/`
+
 ```
 apiVersion: v1
 kind: ReplicationController
@@ -155,4 +157,26 @@ redis-master-kblc1   1/1       Running   1          4d
 redis-slave-i7p5p    1/1       Running   0          4d
 redis-slave-sqisd    1/1       Running   0          4d
 root@kube01:~/kubernetes-1.1.7/examples/guestbook#
+```
+
+This is an example service.yaml file from the guestbook service example
+
+```
+apiVersion: v1
+kind: Service
+metadata:
+  name: frontend
+  labels:
+    name: frontend
+spec:
+  # if your cluster supports it, uncomment the following to automatically create
+  # an external load-balanced IP for the frontend service.
+  #type: LoadBalancer
+  type: NodePort
+  ports:
+    # the port that this service should serve on
+    - port: 80
+      nodePort: 30000
+  selector:
+    name: frontend
 ```
