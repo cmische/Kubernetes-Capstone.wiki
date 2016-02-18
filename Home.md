@@ -18,4 +18,5 @@
  * [Setting up a kubernetes cluster](Setting up a kubernetes cluster)
  * [Setting up and managing the ufw firewall](Setting up and managing the ufw firewall)
  * [Basic kubernetes usage](Basic kubernetes usage)
+ * [Container image manipulation (docker)](Container image manipulation (docker))
 
