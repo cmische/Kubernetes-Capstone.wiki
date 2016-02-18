@@ -6,8 +6,26 @@ This guide assumes kernal parameters are configured; see https://github.com/Misc
 
 Kubernetes has the idea of providers, which are basically the method you use to install the cluster. After downloading a release, you can see a list of current providers in the following directory;
 
-    root@kube01:~/kubernetes-1.1.7/cluster# ls
-    addons  common.sh    gke     kubectl.sh    kube-push.sh  libvirt-coreos  ovirt      saltbase             test-    network.sh  update-storage-objects.sh  vsphere
-    aws     gce          images  kube-down.sh  kube-up.sh    mesos           rackspace  test-conformance.sh  test-smoke.sh    vagrant
-    centos  get-kube.sh  juju    kube-env.sh   kube-util.sh  options.md      README.md  test-e2e.sh          ubuntu           validate-cluster.sh
-    root@kube01:~/kubernetes-1.1.7/cluster# 
+    root@kube01:~/kubernetes-1.1.7/cluster# ls -l | grep d
+    drwxrwxr-x 9 root root  4096 Jan 27 16:06 addons
+    drwxrwxr-x 8 root root  4096 Jan 27 16:06 aws
+    drwxrwxr-x 4 root root  4096 Jan 27 16:06 centos
+    drwxrwxr-x 5 root root  4096 Jan 27 16:06 gce
+    drwxrwxr-x 2 root root  4096 Jan 27 16:06 gke
+    drwxrwxr-x 6 root root  4096 Feb 16 00:32 images
+    drwxrwxr-x 5 root root  4096 Jan 27 16:06 juju
+    -rwxrwxr-x 1 root root  1027 Jan 27 16:06 kube-down.sh
+    drwxrwxr-x 2 root root  4096 Jan 27 16:06 libvirt-coreos
+    drwxrwxr-x 3 root root  4096 Jan 27 16:06 mesos
+    -rw-rw-r-- 1 root root   511 Jan 27 16:06 options.md
+    drwxrwxr-x 2 root root  4096 Jan 27 16:06 ovirt
+    drwxrwxr-x 3 root root  4096 Jan 27 16:06 rackspace
+    -rw-rw-r-- 1 root root   588 Jan 27 16:06 README.md
+    drwxrwxr-x 5 root root  4096 Jan 27 16:06 saltbase
+    drwxrwxr-x 5 root root  4096 Feb  9 01:41 ubuntu
+    -rwxrwxr-x 1 root root  3617 Jan 27 16:06 update-storage-objects.sh
+    drwxrwxr-x 2 root root  4096 Jan 27 16:06 vagrant
+    -rwxrwxr-x 1 root root  3820 Jan 27 16:06 validate-cluster.sh
+    drwxrwxr-x 3 root root  4096 Jan 27 16:06 vsphere
+    root@kube01:~/kubernetes-1.1.7/cluster#
+ 
