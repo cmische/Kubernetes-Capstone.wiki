@@ -81,7 +81,7 @@ No events.
 root@kube01:~/kubernetes-1.1.7/cluster#
 ```
 
-### kubectl \<create|destroy>
+### kubectl \<create|delete>
 
 create or destroy pods, services, replication controllers, and probably more
 
