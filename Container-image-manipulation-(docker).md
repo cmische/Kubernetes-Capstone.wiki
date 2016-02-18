@@ -35,3 +35,5 @@ gcr.io/google_containers/pause         0.8.0                bf595365a558        
 google/debian                          wheezy               ec496b4bc6e3        12 months ago       88.2 MB
 root@kube01:~/kubernetes-1.1.7/examples#
 ```
+
+`docker rmi <IMAGE ID>` removes an unwanted image from the cache, if it's currently in use, it will quickly be redownloaded.
