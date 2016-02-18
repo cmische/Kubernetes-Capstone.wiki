@@ -1,4 +1,6 @@
-The kubernetes documentation worked perfect for me on my up-to-date Debian Jessie linux installation
+# Installing kubernetes on one machine:
+
+The kubernetes documentation works perfect for this, tested using Debian Jessie and Ubuntu Trusty
 
 http://kubernetes.io/v1.1/docs/getting-started-guides/docker.html#step-three-run-the-service-proxy
 
@@ -26,12 +28,11 @@ Just some small notes on bits that may not be covered there:
 
 Just gonna go over quick how to verify those things, as after you get those, the install should work perfectly.
 
-Found this page on stackoverflow: 
-http://stackoverflow.com/questions/34478673/how-to-update-check-the-ubuntu-kernel-configuration
+Kernal configuration options can be found in `/boot/config-*`  (where * represents any sequence of characters afterwords, a common representation)
 
-Which explains that kernal configuration options can be found in `/boot/config-*`  (where * represents any sequence of characters afterwords, a common representation)
+The grub2 options can be found in `/etc/default/grub`
 
-The grub options can be found in `/etc/default/grub`
+If you are using legacy grub, the kernal parameteres can be specified towards the end of /boot/grub/menu.lst
 
 By changing the config options in both of these files accordingly and rebooting, you should be good to install kubernetes according to the documentation.
 
@@ -40,4 +41,5 @@ By changing the config options in both of these files accordingly and rebooting,
     root@Shaggy:/home/carlin# kubectl get svc nginx
     NAME      LABELS      SELECTOR    IP(S)        PORT(S)
     nginx     run=nginx   run=nginx   10.0.0.122   80/TCP
-All in all, I was able to access the web service by pointing my browser at the given url from within the network my server was on `http://10.0.0.122:80/`
+
+All in all, I was able to access the resulting web service by pointing my browser at the given url from within the network my server was on `http://10.0.0.122:80/`
