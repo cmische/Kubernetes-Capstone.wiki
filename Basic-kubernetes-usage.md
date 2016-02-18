@@ -119,3 +119,40 @@ spec:
         ports:
         - containerPort: 80
 ```
+
+This is an example showing the creation and deletion of this replication controller.
+
+```
+root@kube01:~/kubernetes-1.1.7/examples/guestbook# kubectl get pods
+NAME                 READY     STATUS    RESTARTS   AGE
+nginx-04oil          1/1       Running   0          1d
+nginx-9pd92          1/1       Running   0          1d
+nginx-fmzh9          1/1       Running   0          1d
+redis-master-kblc1   1/1       Running   1          4d
+redis-slave-i7p5p    1/1       Running   0          4d
+redis-slave-sqisd    1/1       Running   0          4d
+root@kube01:~/kubernetes-1.1.7/examples/guestbook# kubectl create -f frontend-controller.yaml
+replicationcontrollers/frontend
+root@kube01:~/kubernetes-1.1.7/examples/guestbook# kubectl get pods
+NAME                 READY     STATUS    RESTARTS   AGE
+frontend-673p9       0/1       Running   0          3s
+frontend-knlrj       0/1       Running   0          3s
+frontend-yqpvo       0/1       Running   0          3s
+nginx-04oil          1/1       Running   0          1d
+nginx-9pd92          1/1       Running   0          1d
+nginx-fmzh9          1/1       Running   0          1d
+redis-master-kblc1   1/1       Running   1          4d
+redis-slave-i7p5p    1/1       Running   0          4d
+redis-slave-sqisd    1/1       Running   0          4d
+root@kube01:~/kubernetes-1.1.7/examples/guestbook# kubectl delete -f frontend-controller.yaml
+replicationcontrollers/frontend
+root@kube01:~/kubernetes-1.1.7/examples/guestbook# kubectl get pods
+NAME                 READY     STATUS    RESTARTS   AGE
+nginx-04oil          1/1       Running   0          1d
+nginx-9pd92          1/1       Running   0          1d
+nginx-fmzh9          1/1       Running   0          1d
+redis-master-kblc1   1/1       Running   1          4d
+redis-slave-i7p5p    1/1       Running   0          4d
+redis-slave-sqisd    1/1       Running   0          4d
+root@kube01:~/kubernetes-1.1.7/examples/guestbook#
+```
