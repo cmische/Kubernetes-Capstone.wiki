@@ -155,3 +155,10 @@ The key fingerprint is:
 ...
 root@kube01:~/kubernetes/cluster# 
 ```
+
+If you're on v1.17, verify that the file `kubernetes/cluster/saltbase/salt/generate-cert/make-ca-cert.sh` exists, the entire saltbase directory was missing from the first official stable release download I clicked. Really. Believe me, I checked a few times.
+
+Setup
+----
+
+After that, you're ready to bring up the cluster
