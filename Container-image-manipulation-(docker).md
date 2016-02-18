@@ -74,4 +74,39 @@ Once logged in, you can run
 
 Most of the time, things should follow the following format user/repo:tag, this is actually the format used instead of      \<IMAGE ID> while running docker push and pull. IDs are a unique alternative to using the name.
 
+To find images to pull, run `docker search <name>`
+
+```
+root@kube01:~/kubernetes-1.1.7/cluster/images# docker search nginx
+NAME                      DESCRIPTION                                     STARS     OFFICIAL   AUTOMATED
+nginx                     Official build of Nginx.                        2177      [OK]
+jwilder/nginx-proxy       Automated Nginx reverse proxy for docker c...   511                  [OK]
+richarvey/nginx-php-fpm   Container running Nginx + PHP-FPM capable ...   141                  [OK]
+maxexcloo/nginx-php       Docker framework container with Nginx and ...   55                   [OK]
+million12/nginx-php       Nginx + PHP-FPM 5.5, 5.6, 7.0 (NG), CentOS...   44                   [OK]
+h3nrik/nginx-ldap         NGINX web server with LDAP/AD, SSL and pro...   19                   [OK]
+bitnami/nginx             Bitnami nginx Docker Image                      12                   [OK]
+webdevops/php-nginx       Nginx with PHP-FPM                              7                    [OK]
+maxexcloo/nginx           Docker framework container with Nginx inst...   6                    [OK]
+million12/nginx           Nginx: extensible, nicely tuned for better...   4                    [OK]
+1science/nginx            Nginx Docker images based on Alpine Linux       2                    [OK]
+ixbox/nginx               Nginx on Alpine Linux.                          2                    [OK]
+yfix/nginx                Yfix own build of the nginx-extras package      2                    [OK]
+boomtownroi/nginx         An nginx container with consul support          1                    [OK]
+webdevops/nginx           Nginx container                                 1                    [OK]
+dock0/nginx               Arch container running nginx                    1                    [OK]
+radial/nginx              Spoke container for Nginx, a high performa...   1                    [OK]
+klaemo/nginx              nginx 1.7.0 (mainline)                          1                    [OK]
+desertbit/nginx           Deploy Nginx with some useful presets avai...   1                    [OK]
+servivum/nginx            Nginx Docker Image with Useful Tools            1                    [OK]
+tozd/nginx                Dockerized nginx.                               0                    [OK]
+mariorez/nginx            Base Container for Nginx                        0                    [OK]
+unblibraries/nginx        Baseline non-PHP nginx container                0                    [OK]
+blacklabelops/nginx       Docker Container with Nginx Reverse Proxy ...   0                    [OK]
+c4tech/nginx              Several nginx images for web applications.      0                    [OK]
+root@kube01:~/kubernetes-1.1.7/cluster/images#
+```
+
 So thats how to push and pull images, how do we modify them?
+
+# Modifying docker images
