@@ -1,6 +1,6 @@
 # Container image manipulation (docker)
 
-So some brief explanation of how kubernetes uses docker images first.
+### docker image registries
 
 So when a replication controller .yaml file is made, it has a bit in it that looks like this:
 
