@@ -120,3 +120,7 @@ Two ways to make images, usually you'll start from a pre-existing one.
 ### Manual changes
 
 You can enter a running instance with the command `docker attach <IMAGE ID>` or you can start a new one and enter it with `docker exec -i -t <IMAGE ID> /bin/bash`
+
+Once you're done making changes to the filesystem, exit the container with the `exit` command and run `docker commit`
+
+Out of time for now... gotta work on some other stuff.
