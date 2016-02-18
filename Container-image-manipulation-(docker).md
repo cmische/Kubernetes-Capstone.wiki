@@ -63,3 +63,13 @@ root@kube01:~/kubernetes-1.1.7/examples#
 ```
 
 `docker rmi <IMAGE ID>` removes an unwanted image from the cache, if it's currently in use, it will quickly be redownloaded.
+
+`docker login` by default will try and log you into the docker hub, you must create a user first
+
+Once logged in, you can run
+
+`docker push <IMAGE ID>` and `docker pull <IMAGE ID>` to push and pull respectively.
+
+`docker tag <IMAGE ID>` will allow you to change the name of an image or it's repository.
+
+Most of the time, things should follow the following format user/repo:tag
