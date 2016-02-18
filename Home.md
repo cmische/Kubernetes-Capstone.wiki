@@ -3,7 +3,7 @@
 ## About us
 ![Carlin Mische, Franklin Slaby, Michael Thomas, Heather Malmskog](http://i.imgur.com/9HKTit8.jpg)
 
-## Learning Links (temporary)
+## Learning Links
 
 * https://github.com/kubernetes/kubernetes/tree/master/docs/getting-started-guides
 * http://www.infoq.com/articles/scaling-docker-with-kubernetes
