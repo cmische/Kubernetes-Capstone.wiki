@@ -1,5 +1,28 @@
 # Container image manipulation (docker)
 
+So some brief explanation of how kubernetes uses docker images first.
+
+So when a replication controller .yaml file is made, it has a bit in it that looks like this:
+
+```
+      containers:
+      - name: php-redis
+        image: gcr.io/google_samples/gb-frontend:v3
+```
+
+In this case, this says go to the public google container repository, find the repository google_samples, and grab the image gb-frontend out of it, with the tag v3
+
+Tags are basically a way of versioning your image in increments over upgrades, or really just specifiying an image arbitrarily in general.
+
+To get any image to work with kubernetes, it has to be in a repository somewhere. Thus far, I've taken the easy route and deployed my own image to a free repository I created for my own user. 
+
+So I created my own container image (I'll get to that) and uploaded to the docker hub, it created a repository for me to push to, then I can specify it in kubernetes like the following (My user on dockerhub is mischgasm)
+
+```
+        image: mischgasm/nginx:v5
+```
+
+
 
 `docker ps` lists running containers
 ```
