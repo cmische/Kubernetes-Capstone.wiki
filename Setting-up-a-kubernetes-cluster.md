@@ -116,3 +116,16 @@ PROXY_SETTING=${PROXY_SETTING:-""}
 
 root@kube01:~/kubernetes-1.1.7/cluster/ubuntu#
 ```
+
+For basics, we only changed the following lines from the default install
+
+export nodes=${nodes:-"capstone@169.55.21.75 capstone@169.44.62.101 capstone@169.44.62.99"}
+
+role=${role:-"ai i i"}
+
+export NUM_MINIONS=${NUM_MINIONS:-3}
+
+I haven't test it, but the line
+`export ADMISSION_CONTROL=NamespaceLifecycle,LimitRanger,ServiceAccount,ResourceQuota,DenyEscalatingExec,SecurityContextDeny`
+
+includes DenyEscalatingExec , which we have to remove later, it might be best to just remove it here.
