@@ -42,4 +42,4 @@ By changing the config options in both of these files accordingly and rebooting,
     NAME      LABELS      SELECTOR    IP(S)        PORT(S)
     nginx     run=nginx   run=nginx   10.0.0.122   80/TCP
 
-All in all, I was able to access the resulting web service by pointing my browser at the given url from within the network my server was on `http://10.0.0.122:80/`
+All in all, I was able to access the resulting web service by pointing my browser at the given url `http://10.0.0.122:80/`
