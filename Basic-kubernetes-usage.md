@@ -186,3 +186,9 @@ The port on the service must match the containerPort on the replication controll
 We have three choices for networking our services,
 
 hostPort, NodePort, and LoadBalancer
+
+hostPort: The simplest option; if the containers serving port is available on a node, it will put a copy of itself on the node and use the host networking. Only one container can exist on each node in this way for each port.
+
+NodePort: Containers are created on ephermeral ports and an INCOMING connection to the NodePort is forwarded via a DNAT (Address:Port change from a specified incoming port)
+
+LoadBalancer: Currently only supported on the Google Compute Cloud, automatically configures load balancing for containers for a service via an internal IP address that can be exposed. In this way services can lay on top of each other and form dependencies.
