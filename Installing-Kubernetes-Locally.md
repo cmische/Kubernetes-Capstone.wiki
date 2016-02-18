@@ -1,6 +1,6 @@
 # Installing kubernetes on one machine:
 
-The kubernetes documentation works perfect for this, tested using Debian Jessie and Ubuntu Trusty, using kubernetes stable v1.17
+The kubernetes documentation works perfect for this, tested using Debian Jessie and Ubuntu Trusty, using kubernetes stable  release v1.17
 
 http://kubernetes.io/v1.1/docs/getting-started-guides/docker.html#step-three-run-the-service-proxy
 
