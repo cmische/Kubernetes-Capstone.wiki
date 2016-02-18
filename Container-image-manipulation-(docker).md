@@ -24,6 +24,7 @@ So I created my own container image (I'll get to that) and uploaded to the docke
 
 That explains how repositories work a bit, now for some basic commands
 
+Basic docker commands
 ----
 
 `docker ps` lists running containers
