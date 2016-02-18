@@ -304,6 +304,9 @@ root@kube01:~/kubernetes-1.1.7/cluster#
 
 You'll probably want to copy `/kubernetes/cluster/ubuntu/binaries/kubectl` into your local path somewhere like `/usr/bin/` so that you can use kubectl commands without having to provide the absolute path to the binary.
 
+Troubleshooting
+----
+
 If you continue getting the following error still
 
 ```
