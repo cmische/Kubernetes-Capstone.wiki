@@ -125,7 +125,6 @@ For basics, we only changed the following lines from the default install
 
 `export NUM_MINIONS=${NUM_MINIONS:-3}`
 
-I haven't tested it, but the line
+I haven't tested it, but the following line includes DenyEscalatingExec, which we have to remove later, it causes errors while trying to start the kube-api server, this is specific to Ubuntu that doesn't use it on v1.17, it might be best to just remove it here.
 `export ADMISSION_CONTROL=NamespaceLifecycle,LimitRanger,ServiceAccount,ResourceQuota,DenyEscalatingExec,SecurityContextDeny`
 
-includes DenyEscalatingExec, which we have to remove later, it causes errors while trying to start the kube-api server, this is specific to Ubuntu that doesn't use it on v1.17, it might be best to just remove it here.
