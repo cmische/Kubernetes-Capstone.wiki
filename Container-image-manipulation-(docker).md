@@ -1,0 +1,37 @@
+# Container image manipulation (docker)
+
+
+`docker ps` lists running containers
+```
+root@kube01:~/kubernetes-1.1.7/examples# docker ps
+CONTAINER ID        IMAGE                                                COMMAND                  CREATED             STATUS              PORTS               NAMES
+57542a743b1a        gcr.io/google_containers/exechealthz:1.0             "/exechealthz '-cmd=n"   4 days ago          Up 4 days                               k8s_healthz.7ab5a287_kube-dns-v9-ul4fb_kube-system_84acc0d6-cf00-11e5-af23-066e21bab126_e147b3db
+069423d87289        gcr.io/google_containers/skydns:2015-10-13-8c72f8c   "/skydns -machines=ht"   4 days ago          Up 4 days                               k8s_skydns.58d4a02a_kube-dns-v9-ul4fb_kube-system_84acc0d6-cf00-11e5-af23-066e21bab126_5bcfe780
+ef841f625c36        gcr.io/google_containers/kube2sky:1.11               "/kube2sky -domain=cl"   4 days ago          Up 4 days                               k8s_kube2sky.51466a71_kube-dns-v9-ul4fb_kube-system_84acc0d6-cf00-11e5-af23-066e21bab126_bb1d6e94
+07e3f2999990        gcr.io/google_containers/etcd:2.0.9                  "/usr/local/bin/etcd "   4 days ago          Up 4 days                               k8s_etcd.6490bf29_kube-dns-v9-ul4fb_kube-system_84acc0d6-cf00-11e5-af23-066e21bab126_414e9d72
+19d3a1ef457e        gcr.io/google_containers/pause:0.8.0                 "/pause"                 4 days ago          Up 4 days                               k8s_POD.2688308a_kube-dns-v9-ul4fb_kube-system_84acc0d6-cf00-11e5-af23-066e21bab126_e77e6133
+root@kube01:~/kubernetes-1.1.7/examples#
+```
+
+`docker images` shows you locally cached container images
+
+```
+root@kube01:~/kubernetes-1.1.7/examples# docker images
+REPOSITORY                             TAG                  IMAGE ID            CREATED             SIZE
+mischgasm/nginx                        v5                   6a3adc461b07        45 hours ago        134.5 MB
+mischgasm/nginx                        v4                   b6a4344373ca        46 hours ago        134.5 MB
+nginx                                  latest               69203b7cd029        6 days ago          134.5 MB
+kube-build                             build-bdfb31657a     8bb482dff4e1        8 days ago          1.248 GB
+kube-build                             cross-1.4.2-1        48195d804146        8 days ago          1.127 GB
+hello-world                            latest               690ed74de00f        4 months ago        960 B
+gcr.io/google_containers/skydns        2015-10-13-8c72f8c   2927189088d7        4 months ago        40.55 MB
+golang                                 1.4.2                e8594e1abd4d        5 months ago        562.9 MB
+gcr.io/google_samples/gb-frontend      v3                   c038466384ab        5 months ago        509.7 MB
+gcr.io/google_samples/gb-redisslave    v1                   5f026ddffa27        6 months ago        109.5 MB
+gcr.io/google_containers/exechealthz   1.0                  951a442c1c75        7 months ago        7.096 MB
+gcr.io/google_containers/kube2sky      1.11                 127bcc4fe352        7 months ago        19.17 MB
+gcr.io/google_containers/etcd          2.0.9                d5d77b0a1030        10 months ago       12.82 MB
+gcr.io/google_containers/pause         0.8.0                bf595365a558        10 months ago       241.7 kB
+google/debian                          wheezy               ec496b4bc6e3        12 months ago       88.2 MB
+root@kube01:~/kubernetes-1.1.7/examples#
+```
