@@ -339,4 +339,4 @@ locations=(
 (kube-api fails to start)
 
 check to make sure `DenyEscalatingExec` plugin isn't configured to start in `/etc/default/kube-apiserver`
-Try removing it if you find it there.
+Try removing it if you find it there. This plugin doesn't work in Ubuntu, at least in v1.17
