@@ -4,6 +4,8 @@ Kubernetes is mostly managed using the kubectl binary. If you don't have that co
 
 ### kubectl get
 
+Fetches information.
+
 Listing off some of the more obvious ones first
 
 Some knowledge is required, visit http://kubernetes.io/v1.0/docs/user-guide/README.html for a concept guide. If you aren't sure what any of the following are, RTFM;
@@ -78,3 +80,9 @@ No events.
 
 root@kube01:~/kubernetes-1.1.7/cluster#
 ```
+
+### kubectl <create|destroy>
+
+create or destroy pods, services, replication controllers, and probably more
+
+Parameters can be specified manually, but you are almost always better off creating a .yaml file that has a specification for the thing you want to create.
