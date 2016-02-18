@@ -345,6 +345,6 @@ Additional info
 ----
 
 DNS and a graphical kubernetes UI server can be deployed by running 
-`~/kubernetes-1.1.7/cluster/\<provider>/deployAddons.sh`
+`~/kubernetes-1.1.7/cluster/<provider>/deployAddons.sh`
 
-The default way to access the UI is on your master port 8080 `http://169.55.21.75:8080/ui`
+The default way to access the UI is on your master with port 8080 `http://169.55.21.75:8080/ui`
