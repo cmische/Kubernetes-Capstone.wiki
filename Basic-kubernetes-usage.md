@@ -6,6 +6,10 @@ Kubernetes is mostly managed using the kubectl binary. If you don't have that co
 
 Listing off some of the more obvious ones first
 
+Some knowledge is required, visit http://kubernetes.io/v1.0/docs/user-guide/README.html for a concept guide. If you aren't sure what any of the following are, RTFM;
+
+Cluster, Node, Pod, Label, Selector, Replication Controller, Service, Volume, Namespace
+
 ```
 root@kube01:~/kubernetes-1.1.7/cluster# kubectl get nodes
 NAME            LABELS                                 STATUS
