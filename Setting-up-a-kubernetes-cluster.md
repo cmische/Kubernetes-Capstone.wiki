@@ -340,3 +340,8 @@ locations=(
 
 check to make sure `DenyEscalatingExec` plugin isn't configured to start in `/etc/default/kube-apiserver`
 Try removing it if you find it there. This plugin doesn't work in Ubuntu, at least in v1.17
+
+Additional info
+----
+
+DNS and a graphical kubernetes UI server can be deployed by running root@kube01:~/kubernetes-1.1.7/cluster/\<provider>/deployAddons.sh
