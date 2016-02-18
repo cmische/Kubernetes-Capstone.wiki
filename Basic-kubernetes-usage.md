@@ -180,3 +180,9 @@ spec:
   selector:
     name: frontend
 ```
+
+The port on the service must match the containerPort on the replication controller. I also believe the containerPort must match the port the software in the container is actually serving on, so just changing the port in the replication controller will probably not work without adjusting the container image as well. (Not sure.)
+
+We have three choices for networking our nodes,
+
+hostPort, NodePort, and LoadBalancer
