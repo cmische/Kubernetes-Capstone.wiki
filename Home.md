@@ -15,4 +15,5 @@
 
 ## Kubernetes Install Documentation
  * [Installing Kubernetes Locally](Installing Kubernetes Locally)
+ * [Setting up a kubernetes cluster](Setting up a kubernetes cluster)
 
