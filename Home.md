@@ -14,7 +14,6 @@
 * Ubuntu cluster installation (out of date) http://kubernetes.io/v1.1/docs/getting-started-guides/ubuntu.html
 
 ## Kubernetes Install Documentation
- * [Some basic linux usage tips](Some basic linux usage tips)
  * [Installing Kubernetes Locally](Installing Kubernetes Locally)
  * [Setting up a kubernetes cluster](Setting up a kubernetes cluster)
  * [Setting up and managing the ufw firewall](Setting up and managing the ufw firewall)
