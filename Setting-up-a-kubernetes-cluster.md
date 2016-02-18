@@ -344,6 +344,7 @@ Try removing it if you find it there. This plugin doesn't work in Ubuntu, at lea
 Additional info
 ----
 
-DNS and a graphical kubernetes UI server can be deployed by running `~/kubernetes-1.1.7/cluster/\<provider>/deployAddons.sh`
+DNS and a graphical kubernetes UI server can be deployed by running 
+`~/kubernetes-1.1.7/cluster/\<provider>/deployAddons.sh`
 
 The default way to access the UI is on your master port 8080 `http://169.55.21.75:8080/ui`
