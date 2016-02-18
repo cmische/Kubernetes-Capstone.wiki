@@ -33,4 +33,4 @@ We will be explaining an installation using ubuntu.
 
 1. Download a stable release of kubernetes
 2. Install docker on all nodes (docker-engine should be the name of the official package)
-3. Edit your \<provider\>/config-default.sh file
+3. Edit your \<provider>/config-default.sh file
