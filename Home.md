@@ -28,8 +28,8 @@
 
 ## Project And Weekly Documents
 * [1st Weekly](https://docs.google.com/document/d/1pJfRANoHTHGo892OG9tTtLl-ZeXbIyLMYVFYrrGIj4A/edit?usp=sharing)
-* [1st Weekly](https://docs.google.com/document/d/1yugrqLjkkoajgaGDozl7t-wexIe7k4CxLb84mbWCPGo/edit?usp=sharing)
-* [1st Weekly](https://docs.google.com/document/d/1AogivblBrMa2GY2ccrv6XD0rbovBd-2gjKs8Y6VUGfA/edit?usp=sharing)
+* [2nd Weekly](https://docs.google.com/document/d/1yugrqLjkkoajgaGDozl7t-wexIe7k4CxLb84mbWCPGo/edit?usp=sharing)
+* [3rd Weekly](https://docs.google.com/document/d/1AogivblBrMa2GY2ccrv6XD0rbovBd-2gjKs8Y6VUGfA/edit?usp=sharing)
 * [Project Specification Document](https://docs.google.com/document/d/1DJMYa4KGmpo087apPcSGiPyRt_AC0dtatchpzQyz-H8/edit?usp=sharing)
 
 
