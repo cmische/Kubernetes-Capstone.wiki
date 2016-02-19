@@ -3,6 +3,12 @@
 ## About us
 ![Carlin Mische, Franklin Slaby, Michael Thomas, Heather Malmskog](http://i.imgur.com/9HKTit8.jpg)
 
+## Contact Information
+*Michael Thomas: michael.jun.thomas@ndsu.edu
+*Franklin Slaby: franklin.slaby.1@ndsu.edu
+*Heather Malmskog: heather.malmskog.2@ndsu.edu
+*Carlin Mische: carlinmische@gmail.com
+
 ## Kubernetes Reading Links
 
 * https://github.com/kubernetes/kubernetes/tree/master/docs/getting-started-guides
@@ -19,4 +25,8 @@
  * [Setting up and managing the ufw firewall](Setting up and managing the ufw firewall)
  * [Basic kubernetes usage](Basic kubernetes usage)
  * [Container image manipulation (docker)](Container image manipulation (docker))
+
+## Project And Weekly Documents
+* Under Main page in the Reports And Specification folder
+
 
