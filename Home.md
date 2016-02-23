@@ -11,6 +11,7 @@
 
 ## Kubernetes Reading Links
 
+* http://www.dasblinkenlichten.com/kubernetes-101-the-constructs/
 * https://github.com/kubernetes/kubernetes/tree/master/docs/getting-started-guides
 * http://www.infoq.com/articles/scaling-docker-with-kubernetes
 * https://news.ycombinator.com/item?id=10506372
