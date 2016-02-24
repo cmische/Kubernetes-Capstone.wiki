@@ -34,7 +34,12 @@
 * [4th Weekly](https://docs.google.com/document/d/1VyGUWrobDvH1utdtYlnNlOtzJMam-JiWLY_S7AqlLHY/edit?pref=2&pli=1)
 * [Project Specification Document](https://docs.google.com/document/d/1DJMYa4KGmpo087apPcSGiPyRt_AC0dtatchpzQyz-H8/edit?usp=sharing)
 
-
+## Link's for later reference (Carlin)
+* https://github.com/kubernetes/kubernetes/tree/master/cluster/addons/dns
+* https://docs.docker.com/engine/userguide/eng-image/dockerfile_best-practices/
+* https://github.com/coreos/flannel
+* https://github.com/kubernetes/kubernetes/issues/3760
+* http://kubernetes.io/v1.1/docs/user-guide/update-demo/README.html
 
 
 
