@@ -33,7 +33,7 @@
 * [3rd Weekly (Feb 12th)](https://docs.google.com/document/d/1AogivblBrMa2GY2ccrv6XD0rbovBd-2gjKs8Y6VUGfA/edit?usp=sharing)
 * [4th Weekly (Feb 19th)](https://docs.google.com/document/d/1VyGUWrobDvH1utdtYlnNlOtzJMam-JiWLY_S7AqlLHY/edit?pref=2&pli=1)
 * [5th Weekly (Feb 26th)](https://docs.google.com/document/d/1TGBH__Ymh3kNv84URKCc7Qcx83K61b9H5MHEEfZQAWA/edit)
-*[6th Weekly (March 4th)](https://docs.google.com/document/d/1IEOdc5434NpVJUVnOE8YeDcoMCQVGfdeIRYitNnoSqk/edit)
+* [6th Weekly (March 4th)](https://docs.google.com/document/d/1IEOdc5434NpVJUVnOE8YeDcoMCQVGfdeIRYitNnoSqk/edit)
 * [Project Specification Document](https://docs.google.com/document/d/1DJMYa4KGmpo087apPcSGiPyRt_AC0dtatchpzQyz-H8/edit?usp=sharing)
 
 ## Link's for later reference (Carlin)
