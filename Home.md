@@ -35,7 +35,7 @@
 * [5th Weekly (Feb 26th)](https://docs.google.com/document/d/1TGBH__Ymh3kNv84URKCc7Qcx83K61b9H5MHEEfZQAWA/edit)
 * [6th Weekly (March 4th)](https://docs.google.com/document/d/1IEOdc5434NpVJUVnOE8YeDcoMCQVGfdeIRYitNnoSqk/edit)
 * [7th Weekly (March 11th)](https://docs.google.com/document/d/1SCAAtQOQe6-A36MEQ1y2mIVTZwFFX8ipMT_on_7i4As/edit)
-* [8th Weekly (March 11th)](https://docs.google.com/document/d/1MAzQt-F49E17EFVVhlHa_CUjRt9rlon_yj16h72XXOE/edit?usp=sharing)
+* [8th Weekly (March 25th)](https://docs.google.com/document/d/1MAzQt-F49E17EFVVhlHa_CUjRt9rlon_yj16h72XXOE/edit?usp=sharing)
 * [Project Specification Document](https://docs.google.com/document/d/1DJMYa4KGmpo087apPcSGiPyRt_AC0dtatchpzQyz-H8/edit?usp=sharing)
 * [Mid-Term Presentation Slides](https://docs.google.com/presentation/d/1XyS90SmNjIhDwOQ4TZbVWjtKHLVedcSiZu3b4ZlKjtM/edit?usp=sharing)
 * [Mid- Term Sprint Report/ Post-Mortem](https://docs.google.com/document/d/1vBEK08byvLVPmzEQyKE6y81q7WnGROvmKFcMYpcivHM/edit?usp=sharing)
